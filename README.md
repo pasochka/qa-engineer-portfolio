@@ -6,7 +6,7 @@ QA Engineer with **4 years of commercial experience** in software testing. My ma
 
 | Area | Materials |
 |---|---|
-| Manual testing | Anonymized feature checklist and bug reports |
+| Manual testing | [Manual testing examples](manual-testing/README.md) |
 | API testing | Postman collection covering authentication, user profile, lessons, meditation courses, diary statistics and payment workflows |
 | Test automation | Playwright example for uploading audio files through an admin interface |
 | Additional practice | Basic SQL, Python and Selenium; introductory JMeter practice |
@@ -25,11 +25,12 @@ QA Engineer with **4 years of commercial experience** in software testing. My ma
 ```text
 .
 ├── manual-testing/
-│   └── meditation-app-testing-samples-anonymized.xlsx
+│   └── README.md
 ├── api-testing/
-│   ├── meditation-app-api.postman_collection.json
-│   └── meditation-app-test-environment.example.json
+│   ├── myproject-app-api.postman_collection.json
+│   └── myproject-app-test-environment.example.json
 ├── automation/
+│   ├── package.json
 │   ├── upload-meditations.js
 │   └── .env.example
 └── README.md
@@ -37,7 +38,7 @@ QA Engineer with **4 years of commercial experience** in software testing. My ma
 
 ## API testing — Postman
 
-The collection contains 34 requests grouped by functional areas:
+The collection contains 18 requests grouped by functional areas:
 
 - Registration and authentication
 - User profile and notification settings
@@ -64,6 +65,6 @@ The example uses environment variables for configuration and credentials. It is 
 
 ## Notes on confidentiality
 
-All materials in this repository must be anonymized before publication. Internal URLs, credentials, personal data, project identifiers, private task links and proprietary source code are not included. The manual-testing workbook is an edited, anonymized sample; it preserves recorded results and does not invent missing test steps or expected results.
+All materials in this repository must be anonymized before publication. Internal URLs, credentials, personal data, project identifiers, private task links and proprietary source code are not included. The manual-testing examples are edited, anonymized samples; they preserve recorded results and identify expected results drafted from issue descriptions where source details were incomplete. Demonstration test cases are illustrative examples, not test cases executed on a commercial project.
 
 Use only systems and accounts for which you have explicit authorization. Never commit `.env` files, real tokens, passwords or production data.
