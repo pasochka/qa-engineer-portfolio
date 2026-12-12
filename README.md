@@ -1,26 +1,131 @@
-# QA Engineer Portfolio
 
-QA Engineer with **4 years of commercial experience** in software testing. My main focus is manual testing, supported by practical experience with API testing and test automation.
+<div align="center">
 
-## What you can find here
+# 🧪 QA Engineer Portfolio
 
-| Area | Materials |
+### Manual QA · API Testing · Test Automation
+
+![Experience](https://img.shields.io/badge/Experience-4%20Years-ff69b4?style=for-the-badge)
+![Manual QA](https://img.shields.io/badge/Manual%20QA-ffb6c1?style=for-the-badge)
+![API Testing](https://img.shields.io/badge/API%20Testing-ffc0cb?style=for-the-badge)
+![Playwright](https://img.shields.io/badge/Playwright-ff69b4?style=for-the-badge)
+
+</div>
+
+---
+
+## 🌸 About me
+
+QA Engineer with **4 years of commercial experience** in software testing.
+
+My main focus is manual testing, supported by practical experience with API testing and test automation.
+
+I have experience testing web applications, backend services, mobile applications and games.
+
+---
+
+## 🗂️ What you can find here
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📝 Manual Testing
+
+- Feature checklists
+- Bug reports
+- Test cases
+
+[Explore examples →](manual-testing/README.md)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔌 API Testing
+
+- REST API
+- Postman collections
+- Positive and negative scenarios
+
+18 requests covering different functional areas.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 Test Automation
+
+- Playwright
+- JavaScript
+- UI automation
+
+An example of automating an admin-panel workflow.
+
+</td>
+<td width="50%" valign="top">
+
+### 📚 Additional Practice
+
+- SQL
+- Python
+- Selenium
+- JMeter
+
+Basic and introductory practical experience.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 💼 Experience
+
+| Area | Experience |
 |---|---|
-| Manual testing | [Manual testing examples](manual-testing/README.md) |
-| API testing | Postman collection covering authentication, user profile, lessons, meditation courses, diary statistics and payment workflows |
-| Test automation | Playwright example for uploading audio files through an admin interface |
-| Additional practice | Basic SQL, Python and Selenium; introductory JMeter practice |
+| 🌐 Web | Web applications and admin panels |
+| ⚙️ Backend | Backend services and REST APIs |
+| 📱 Mobile | Android and iOS applications |
+| 🎮 Games | Mobile, browser and PC games |
+| 💳 Business logic | User profiles, subscriptions, orders and payment-related workflows |
 
-## Experience
+### 🔍 Testing types
 
-- Web applications, backend services and REST APIs.
-- Android and iOS mobile applications.
-- Mobile, browser and PC games.
-- User profiles, subscriptions, orders and payment-related workflows.
-- Functional, regression, integration, smoke and exploratory testing.
-- Test documentation, bug reporting and collaboration with developers and product teams.
+![Functional](https://img.shields.io/badge/Functional-ff69b4?style=flat-square)
+![Regression](https://img.shields.io/badge/Regression-ffb6c1?style=flat-square)
+![Integration](https://img.shields.io/badge/Integration-ffc0cb?style=flat-square)
+![Smoke](https://img.shields.io/badge/Smoke-ff69b4?style=flat-square)
+![Exploratory](https://img.shields.io/badge/Exploratory-ffb6c1?style=flat-square)
+![API](https://img.shields.io/badge/API-ffc0cb?style=flat-square)
 
-## Repository structure
+---
+
+## 🛠️ Tech Stack
+
+**API & Backend**
+
+![Postman](https://img.shields.io/badge/Postman-ff69b4?style=flat-square)
+![REST API](https://img.shields.io/badge/REST%20API-ffb6c1?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-ffc0cb?style=flat-square)
+
+**Automation & Programming**
+
+![Playwright](https://img.shields.io/badge/Playwright-ff69b4?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-ffb6c1?style=flat-square)
+![Python](https://img.shields.io/badge/Python-ffc0cb?style=flat-square)
+![Selenium](https://img.shields.io/badge/Selenium-ff69b4?style=flat-square)
+
+**Other Tools**
+
+![JMeter](https://img.shields.io/badge/JMeter-ffb6c1?style=flat-square)
+![Git](https://img.shields.io/badge/Git-ffc0cb?style=flat-square)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-ff69b4?style=flat-square)
+![Charles](https://img.shields.io/badge/Charles-ffb6c1?style=flat-square)
+
+---
+
+## 📁 Repository Structure
 
 ```text
 .
@@ -36,35 +141,26 @@ QA Engineer with **4 years of commercial experience** in software testing. My ma
 └── README.md
 ```
 
-## API testing — Postman
+---
 
-The collection contains 18 requests grouped by functional areas:
+## 🔐 Confidentiality
 
-- Registration and authentication
-- User profile and notification settings
-- Lessons and progress
-- Meditation courses
-- Diary statistics
-- Orders and payment integrations
+> ⚠️ All portfolio materials are anonymized.
+>
+> Internal URLs, credentials, personal data, project identifiers and proprietary source code are not included.
 
-The collection is a sanitized example. Configure a private Postman environment with a test API URL and synthetic test-account credentials before running requests. The sign-in request stores the returned access token in a collection variable.
+The manual-testing examples preserve recorded results where available. Expected results drafted from incomplete issue descriptions are explicitly marked.
 
-## Test automation — Playwright
+Demonstration test cases are illustrative examples, not test cases executed on a commercial project.
 
-The JavaScript example automates an admin-panel workflow:
+Never commit real credentials, tokens, passwords or production data.
 
-1. Sign in to an admin panel.
-2. Open a course editor.
-3. Read meditation metadata from a JSON file.
-4. Download audio files.
-5. Upload files and fill in form fields.
-6. Save each record and verify that the form closes.
-7. Remove temporary files and close the browser.
+---
 
-The example uses environment variables for configuration and credentials. It is a practical UI automation example, not a production-ready test framework. The create-button locator and post-save condition may need to be adapted to the target test application's current UI.
+<div align="center">
 
-## Notes on confidentiality
+### 💗 Thanks for visiting my portfolio!
 
-All materials in this repository must be anonymized before publication. Internal URLs, credentials, personal data, project identifiers, private task links and proprietary source code are not included. The manual-testing examples are edited, anonymized samples; they preserve recorded results and identify expected results drafted from issue descriptions where source details were incomplete. Demonstration test cases are illustrative examples, not test cases executed on a commercial project.
+*Made with curiosity, attention to detail and a little pink magic.*
 
-Use only systems and accounts for which you have explicit authorization. Never commit `.env` files, real tokens, passwords or production data.
+</div>
