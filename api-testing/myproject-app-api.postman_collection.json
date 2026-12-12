@@ -1,11 +1,9 @@
 {
   "info": {
-    "_postman_id": "f826558d-25d6-473c-bef2-6b6656d53a4f",
     "name": "QA Portfolio — project_test App API",
     "description": "Sanitized API testing collection prepared for a QA portfolio. The collection covers authentication, user profile, lessons, project_test courses, diary statistics, and order/payment workflows. All credentials and environment-specific values must be supplied through a private Postman environment. Use only a test environment and test accounts.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
-    "_exporter_id": "37309421",
-    "_collection_link": "https://go.postman.co/collection/37309421-f826558d-25d6-473c-bef2-6b6656d53a4f?source=collection_link"
+    "_collection_link": "/////"
   },
   "item": [
     {
