@@ -1,4 +1,15 @@
-# Manual testing examples
+
+<div align="center">
+
+# 📝 Manual Testing Examples
+
+![Checklist](https://img.shields.io/badge/Feature%20Checklist-17%20checks-ff69b4?style=for-the-badge)
+![Bug Reports](https://img.shields.io/badge/Bug%20Reports-10-ffb6c1?style=for-the-badge)
+![Test Cases](https://img.shields.io/badge/Demo%20Test%20Cases-12-ffc0cb?style=for-the-badge)
+
+</div>
+
+---
 
 ## Feature checklist
 
