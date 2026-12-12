@@ -1,0 +1,27 @@
+{
+  "id": "qa-portfolio-test-environment",
+  "name": "QA Portfolio — Test Environment (template)",
+  "values": [
+    {
+      "key": "baseUrl",
+      "value": "https://api.example.test",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "testEmail",
+      "value": "qa@example.test",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "testPassword",
+      "value": "CHANGE_ME_TO_A_TEST_PASSWORD",
+      "type": "secret",
+      "enabled": true
+    }
+  ],
+  "_postman_variable_scope": "environment",
+  "_postman_exported_at": "2026-12-12T00:00:00.000Z",
+  "_postman_exported_using": "Postman"
+}

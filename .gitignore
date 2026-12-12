@@ -1,0 +1,11 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated files
+node_modules/
+playwright-report/
+test-results/
+*.log
+temp-*.mp3

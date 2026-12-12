@@ -1,0 +1,12 @@
+{
+  "name": "qa-portfolio-playwright-example",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright example for an admin-panel audio upload workflow",
+  "scripts": {
+    "upload:meditations": "node --env-file=.env upload-meditations.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.56.0"
+  }
+}
