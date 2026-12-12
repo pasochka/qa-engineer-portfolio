@@ -13,7 +13,7 @@
 </div>
 
 ---
-
+[🇬🇧 English](README.md) · [🇷🇺 Русский](README_RU.md)
 ## 🌸 About me
 
 QA Engineer with **4 years of commercial experience** in software testing.
